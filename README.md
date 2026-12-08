@@ -1,6 +1,6 @@
 # __Clean: AdobeReaderXI__
 [![Release](https://img.shields.io/badge/Release-v1.2-brightgreen.svg)](https://github.com/davitupsoft/diuSft-App.Clean-AdobeReaderXI/releases/tag/v1.2)
-[![Ref.BracketCode](https://img.shields.io/badge/Ref.BracketCode-%5B%20A%3ACARXI-v1.2:05.2015.12%20%5D-red.svg)](https://support.davitupsoft.com/faqs?dev=Ref.BracketCode)
+[![Ref.BracketCode](https://img.shields.io/badge/Ref.BracketCode-%5B%20A%3ACARXI--v1.2:05.2015.12%20%5D-red.svg)](https://support.davitupsoft.com/faqs?dev=Ref.BracketCode)
 [![Original](https://img.shields.io/badge/Original-Developer-blueviolet.svg)](https://support.davitupsoft.com/faqs?dev=Orig.Dev)<br>
 [![Target framework](https://img.shields.io/badge/Target%20framework-.NET%20Framework%204%20Client%20Profile-lightgrey.svg)](https://www.microsoft.com/en-us/download/details.aspx?id=17113)
 [![License](https://img.shields.io/badge/License-Apache%202-blue.svg)](https://github.com/davitupsoft/diuSft-App.Clean-AdobeReaderXI/blob/main/LICENSE)
