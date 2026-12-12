@@ -37,7 +37,7 @@ Copyright &copy; 2015-2026 **DavItUp Software** (DavItUp|Soft). All Rights Reser
 
 > ### Licensed under the _Apache License, Version 2.0_
 > 
-> &nbsp;&nbsp;&nbsp;Copyright (C) ???? DavItUp Software (DavItUp|Soft)<br>
+> &nbsp;&nbsp;&nbsp;Copyright (C) ???? DavItUp Software (DavItUp|Soft)<br><br>
 > &nbsp;&nbsp;&nbsp;Licensed under the Apache License, Version 2.0 (the "License");<br>
 > &nbsp;&nbsp;&nbsp;you may not use this file except in compliance with the License.<br>
 > &nbsp;&nbsp;&nbsp;You may obtain a copy of the License at<br><br>
