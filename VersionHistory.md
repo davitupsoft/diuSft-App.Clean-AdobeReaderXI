@@ -19,8 +19,8 @@
 - Added New Background Image
 - Added About Button
 - Added About Clean: AdobeReaderXI Dialog
-- Added Website: www.software.davitup.com link to About Dialog
-- Added Twitter: @DavItUpSoft link to About Dialog
+- Added Website: [www.**software.davitup**.com &rarr;](https://www.software.davitup.com/ "https://www.software.davitup.com/") link to About Dialog
+- Added Twitter: [**@DavItUpSoft** &rarr;](https://www.facebook.com/DavItUpSoft "https://www.facebook.com/DavItUpSoft") link to About Dialog
 
 ### v1.0 (24-Dec-2014):
 - Unable to obtain rights to use Adobe Logos
